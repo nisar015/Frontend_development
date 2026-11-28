@@ -40,10 +40,16 @@ class ExpenseTracker extends Component {
         newexpense.push(this.state.newExpense)
         this.setState({Expenses:newexpense})
     }
+    handleupdate=()=>{
+        const newexpense=[...this.state.Expenses]
+        newexpense[this.state.Editindex]=this.state.newExpense
+        this.setState({Expense:newexpense,Editindex:null})
+
+    }
     render(){
         return <div>
 
-            <ExpenseForm varnewExpense={this.state.newExpense} varhandlechange={this.handleinputchange} varhandleadd={this.handleadd}/>
+            <ExpenseForm varnewExpense={this.state.newExpense} varhandlechange={this.handleinputchange} varhandleadd={this.handleadd} varhandleupdate={this.handleupdate}/>
             <ExpenseTrackerTable varedit={this.handleedit} expensedata={this.state.Expenses} vardel={this.handleDelete}/>
         </div>
 
