@@ -43,7 +43,7 @@ class ExpenseTracker extends Component {
     handleupdate = () => {
         const newexpense = [...this.state.Expenses]
         newexpense[this.state.Editindex] = this.state.newExpense
-        this.setState({ Expense: newexpense, Editindex: null })
+        this.setState({ Expenses: newexpense, Editindex: null })
 
     }
     render() {
