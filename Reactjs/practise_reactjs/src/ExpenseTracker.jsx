@@ -56,7 +56,7 @@ class ExpenseTracker extends Component {
             Date: "",
             Description: ""
         }
-        this.setState({newexpense:newexpense})
+        this.setState({newExpense:newexpense})
     }
     render() {
         return <div>
