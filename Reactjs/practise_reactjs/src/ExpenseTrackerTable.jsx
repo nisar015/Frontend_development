@@ -20,7 +20,7 @@ class ExpenseTrackerTable extends Component {
                 </thead>
                 <tbody>
                     {this.props.expensedata.map((expense,index) => {
-                        return <tr>
+                        return <tr key={index}>
                             <td>{expense.ExpenseID}</td>
                             <td>{expense.ExpenseTitle}</td>
                             <td>{expense.Category}</td>
