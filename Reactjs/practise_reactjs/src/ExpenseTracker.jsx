@@ -39,6 +39,7 @@ class ExpenseTracker extends Component {
         const newexpense = [...this.state.Expenses]
         newexpense.push(this.state.newExpense)
         this.setState({ Expenses: newexpense })
+        this.handleclearform()
     }
     handleupdate = () => {
         const newexpense = [...this.state.Expenses]
