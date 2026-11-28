@@ -20,8 +20,9 @@ class ExpenseForm extends Component {
 
             <label htmlFor="">Description</label>
             <input type="text" name="Description" onChange={(e)=>{this.props.varhandlechange(e)}} value={Description}/><br />
-            <button type="button" onClick={this.props.varhandleadd}>Add</button>
-            <button type="button" onClick={this.props.varhandleupdate}>Update</button>
+            {this.props.vareditindex != null ? 
+            <button type="button" onClick={this.props.varhandleadd}>Add</button> : 
+            <button type="button" onClick={this.props.varhandleupdate}>Update</button>}
         </div>
     }
 

@@ -62,7 +62,7 @@ class ExpenseTracker extends Component {
     render() {
         return <div>
 
-            <ExpenseForm varnewExpense={this.state.newExpense} varhandlechange={this.handleinputchange} varhandleadd={this.handleadd} varhandleupdate={this.handleupdate} />
+            <ExpenseForm varnewExpense={this.state.newExpense} varhandlechange={this.handleinputchange} varhandleadd={this.handleadd} varhandleupdate={this.handleupdate} vareditindex={this.state.Editindex}/>
             <ExpenseTrackerTable varedit={this.handleedit} expensedata={this.state.Expenses} vardel={this.handleDelete} />
         </div>
 
