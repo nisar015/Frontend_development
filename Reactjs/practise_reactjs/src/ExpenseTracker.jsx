@@ -46,6 +46,17 @@ class ExpenseTracker extends Component {
         this.setState({ Expenses: newexpense, Editindex: null })
 
     }
+    handleclearform = () => {
+        const newexpense = {
+            ExpenseID: "",
+            ExpenseTitle: "",
+            Category: "",
+            PaymentMethod: "",
+            Date: "",
+            Description: ""
+        }
+        this.setState({newexpense:newexpense})
+    }
     render() {
         return <div>
 
