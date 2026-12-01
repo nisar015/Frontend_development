@@ -565,3 +565,22 @@ c1.mileage=8
 Car.wheels=5
 print(c1.company,c1.mil,c1.wheels)
 print(c2.company,c2.mil,c2.wheels)
+
+
+# unlike instance variable and class/static variable we have 3 methods,instance , class and static methods 
+class methods:
+    school="telusko"
+    def __init__(self,m1,m2,m3):
+        self.m1=m1
+        self.m2=m2
+        self.m3=m3
+    def avg(self):   #instance method because it works with obj's
+        return (self.m1+self.m2+self.m3)//3
+    def info(cls):
+        return cls.school
+    
+s1=methods(1,5,6) 
+s2=methods(5,54,5) 
+print(s1.avg())
+print(methods.info())
+        
