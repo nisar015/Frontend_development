@@ -576,11 +576,17 @@ class methods:
         self.m3=m3
     def avg(self):   #instance method because it works with obj's
         return (self.m1+self.m2+self.m3)//3
+    def get(self):
+        return self.m1
+    def set(self,value):
+        self.m1=value
+    @classmethod   #while using a class method we need special method called as decorator.
     def info(cls):
         return cls.school
     
 s1=methods(1,5,6) 
 s2=methods(5,54,5) 
+s1.set(24)
 print(s1.avg())
-print(methods.info())
+print(methods.info()) #because info should with all the obj's we use methods.info() here 
         
