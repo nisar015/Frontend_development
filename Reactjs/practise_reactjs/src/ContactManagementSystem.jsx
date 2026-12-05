@@ -46,11 +46,13 @@ class ContactManagementSystem extends Component {
         const addcontact = [...this.state.Contacts]
         addcontact.push(this.state.newcontact)
         this.setState({ Contacts: addcontact })
+        this.handleclearform()
     }
     handleUpdatetask = () => {
         const updatcon = [...this.state.Contacts]
         updatcon[this.state.editindex] = this.state.newcontact
         this.setState({ Contacts: updatcon, editindex: null })
+        this.handleclearform()
     }
     handleclearform = () => {
         const newcontact = {
