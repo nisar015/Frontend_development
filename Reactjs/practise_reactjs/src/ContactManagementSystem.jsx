@@ -23,34 +23,46 @@ class ContactManagementSystem extends Component {
             filterbycontype: ""
         }
     }
-    handleinputchange=(event)=>{
-        const inputval={...this.state.newcontact}
-        inputval[event.target.name]=event.target.value
-        this.setState({newcontact:inputval})
+    handleinputchange = (event) => {
+        const inputval = { ...this.state.newcontact }
+        inputval[event.target.name] = event.target.value
+        this.setState({ newcontact: inputval })
     }
-    handlesearchname=(event)=>{
-        this.setState({searchbyname:event.target.value})
+    handlesearchname = (event) => {
+        this.setState({ searchbyname: event.target.value })
     }
-    handleinputfilter=(event)=>{
-        this.setState({filterbycontype:event.target.value})
+    handleinputfilter = (event) => {
+        this.setState({ filterbycontype: event.target.value })
     }
-    handledit=(con,index)=>{
-        this.setState({newcontact:con,editindex:index})
+    handledit = (con, index) => {
+        this.setState({ newcontact: con, editindex: index })
     }
-    handledelete=(index)=>{
-        const delcontact=[...this.state.Contacts]
-        delcontact.splice(index,1)
-        this.setState({Contacts:delcontact})
+    handledelete = (index) => {
+        const delcontact = [...this.state.Contacts]
+        delcontact.splice(index, 1)
+        this.setState({ Contacts: delcontact })
     }
-    handleaddtask=()=>{
-        const addcontact=[...this.state.Contacts]
+    handleaddtask = () => {
+        const addcontact = [...this.state.Contacts]
         addcontact.push(this.state.newcontact)
-        this.setState({Contacts:addcontact})
+        this.setState({ Contacts: addcontact })
     }
-    handleUpdatetask=()=>{
-        const updatcon=[...this.state.Contacts]
-        updatcon[this.state.editindex]=this.state.newcontact
-        this.setState({Contacts:updatcon,editindex:null})
+    handleUpdatetask = () => {
+        const updatcon = [...this.state.Contacts]
+        updatcon[this.state.editindex] = this.state.newcontact
+        this.setState({ Contacts: updatcon, editindex: null })
+    }
+    handleclearform = () => {
+        const newcontact = {
+            ContactID: "",
+            FullName: "",
+            Email: "",
+            PhoneNumber: "",
+            Address: "",
+            Company: "",
+            ContactType: ""
+        }
+        this.setState({newcontact:newcontact})
     }
     render() {
         // const mobilepattern=/^\d{1,10}$/
@@ -61,7 +73,7 @@ class ContactManagementSystem extends Component {
         // const filterbycontacttype = this.state.Contacts.filter((con) => {
         //     return con.ContactType = this.state.filterbycontype
         // })
-        const { 
+        const {
             ContactID,
             FullName,
             Email,

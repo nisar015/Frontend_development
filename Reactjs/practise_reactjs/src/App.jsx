@@ -1,8 +1,8 @@
 import './App.css'
 // import EventManagementSystem from './EventManagementSystem'
-import ExpenseTracker from './ExpenseTracker'
+// import ExpenseTracker from './ExpenseTracker'
 // import CourseManagementSystem from './CourseManagementSystem'
-// import ContactManagementSystem from './ContactManagementSystem'
+import ContactManagementSystem from './ContactManagementSystem'
 // import TodoTaskManagement from './TodoTaskManagement'
 // import EmployeeManagementSystem from './EmployeeManagementSystem'
 // import ProductInventoryManagement from './ProductInventoryManagement'
@@ -33,8 +33,8 @@ function App() {
       {/* <TodoTaskManagement/> */}
       {/* <CourseManagementSystem/> */}
       {/* <EventManagementSystem/> */}
-      <ExpenseTracker/>
-      {/* <ContactManagementSystem/> */}
+      {/* <ExpenseTracker/> */}
+      <ContactManagementSystem/>
     </div>
   )
 }
