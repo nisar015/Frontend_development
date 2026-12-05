@@ -21,7 +21,7 @@ class TodoTaskManagement extends Component {
             editindex: null,
             searchbytask: "",
             filterbystat: [],
-            mobilepattern:/^\d{1,10}$/,
+            mobilepattern:/^{a-zA-Z0-9}+$/,
             mobilenum:null,
             totalexpenses:null
 
