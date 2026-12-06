@@ -4,7 +4,7 @@ import Child from "./child";
 class Parent extends Component{
     render(){
         return <>
-        <Child/>
+        <Child message={this.props.message}/>
         </>
     }
 }
