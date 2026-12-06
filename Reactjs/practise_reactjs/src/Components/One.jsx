@@ -11,7 +11,7 @@ class One extends Component {
     return (
       <div>
         <h2>One comp</h2>
-        <Two />
+        <Two msg={this.state.message}/>
       </div>
     )
   }
