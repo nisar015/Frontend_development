@@ -26,7 +26,7 @@ function App() {
       <FuncComp/> */}
       {/* <FuncComp1/>
       <FuncComp2/>
-      <Xyz/> */}
+      <Xyz/> */} 
       {/* <CRUD /> */}
       {/* <StudentManagementSystem /> */}
       {/* <EmployeeManagementSystem/> */}
