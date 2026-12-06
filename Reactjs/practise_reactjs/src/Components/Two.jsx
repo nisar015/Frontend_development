@@ -5,7 +5,7 @@ class Two extends Component{
         console.log(this.props.msg);
         return <div>
             <h2>Two comp</h2>
-            <Three />
+            <Three msg={this.props.msg}/>
         </div>
     }
 }

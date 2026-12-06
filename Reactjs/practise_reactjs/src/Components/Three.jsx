@@ -5,7 +5,7 @@ class Three extends Component{
     render(){
         return <div>
             <h2>Three comp</h2>
-            <Four/>
+            <Four msg={this.props.msg}/>
         </div>
     }
 }
