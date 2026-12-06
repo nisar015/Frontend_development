@@ -1,5 +1,6 @@
 import './App.css'
-import First from './component/first'
+// import First from './component/first'
+import HigherOrderComponent from './HOC/HigherOrderComponent'
 // import One from './Components/'
 // import Main from './components/main'
 // import EventManagementSystem from './EventManagementSystem'
@@ -40,7 +41,8 @@ function App() {
       {/* <ContactManagementSystem/> */}
       <h2>app Component</h2>
       {/* <One/> */}
-      <First/>
+      {/* <First/> */}
+      <HigherOrderComponent/>
       {/* <Main /> */}
     </div>
   )
