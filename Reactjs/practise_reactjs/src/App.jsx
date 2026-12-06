@@ -1,5 +1,6 @@
 import './App.css'
-import One from './Components/One'
+import First from './component/first'
+// import One from './Components/'
 // import Main from './components/main'
 // import EventManagementSystem from './EventManagementSystem'
 // import ExpenseTracker from './ExpenseTracker'
@@ -38,7 +39,8 @@ function App() {
       {/* <ExpenseTracker/> */}
       {/* <ContactManagementSystem/> */}
       <h2>app Component</h2>
-      <One/>
+      {/* <One/> */}
+      <First/>
       {/* <Main /> */}
     </div>
   )
