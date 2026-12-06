@@ -1,6 +1,7 @@
 import './App.css'
+import MouseHoverHOC from './HOC/MouseHoverHOC'
+import ClickHOC from './HOC/ClickHOC'
 // import First from './component/first'
-import HigherOrderComponent from './HOC/HigherOrderComponent'
 // import One from './Components/'
 // import Main from './components/main'
 // import EventManagementSystem from './EventManagementSystem'
@@ -42,8 +43,10 @@ function App() {
       <h2>app Component</h2>
       {/* <One/> */}
       {/* <First/> */}
-      <HigherOrderComponent/>
       {/* <Main /> */}
+      <ClickHOC/>
+      <hr />
+      <MouseHoverHOC />
     </div>
   )
 }
