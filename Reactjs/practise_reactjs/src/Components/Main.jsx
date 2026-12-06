@@ -1,5 +1,5 @@
 import { Component } from "react";
-
+import Parent from "./parent";
 class Main extends Component{
     constructor(){
         super()
@@ -9,6 +9,7 @@ class Main extends Component{
     }
     render(){
         return <div>
+            <Parent />
         </div>
     }
 }
