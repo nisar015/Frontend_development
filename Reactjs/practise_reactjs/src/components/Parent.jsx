@@ -3,7 +3,7 @@ import Child from "./child";
 
 class Parent extends Component{
     render(){
-        console.log(this.props.message);
+        console.log("thisi is",this.props.message);
         return <>
         <Child message={this.props.message}/>
         </>
