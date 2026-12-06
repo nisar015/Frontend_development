@@ -3,7 +3,9 @@ import { Component } from 'react'
 class One extends Component {
   render() {
     return (
-      <div>One</div>
+      <div>
+        <h2>One comp</h2>
+      </div>
     )
   }
 }
