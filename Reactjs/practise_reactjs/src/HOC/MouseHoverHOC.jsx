@@ -7,6 +7,7 @@ class MouseHoverHOC extends Component {
             <button onClick={this.props.handleincreament}>Increament</button>
             <button onClick={this.props.handleDecreament}>Decreament</button>
             <button onClick={this.props.handlereset}>reset</button>
+            <h2>{this.props.count}</h2>
         </div>
     }
 }
