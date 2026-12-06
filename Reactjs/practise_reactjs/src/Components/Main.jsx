@@ -1,15 +1,17 @@
 import { Component } from "react";
 import Parent from "./parent";
-class Main extends Component{
-    constructor(){
+class Main extends Component {
+    constructor() {
         super()
-        this.state={
-            message:"this ia a msg"
+        this.state = {
+            message: "this ia a msg"
         }
     }
-    render(){
+    render() {
         return <div>
-            <Parent />
+
+            <h2>Main Component</h2>
+            <Parent msg={this.state.message}/>
         </div>
     }
 }
