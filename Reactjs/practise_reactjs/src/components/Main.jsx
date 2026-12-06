@@ -10,6 +10,7 @@ class Main extends Component{
     }
     render(){
         return <>
+        <h1>thios heading</h1>
         <Parent  message={this.state.msg}/>
         </>
     }
