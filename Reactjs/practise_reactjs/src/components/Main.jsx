@@ -10,7 +10,7 @@ class Main extends Component{
     }
     render(){
         return <>
-        <Parent/>
+        <Parent message={this.state.msg}/>
         </>
     }
 }
