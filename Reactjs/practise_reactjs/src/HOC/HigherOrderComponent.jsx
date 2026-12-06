@@ -19,8 +19,8 @@ const HigherOrderComponent = (WrapperComp)=>{
         }
         render(){
             return <WrapperComp {...this.state}
-            handleincrease={this.handleincrease()}
-            handledecrease={this.handledecrease()}
+            handleincreament={this.handleincrease()}
+            handleDecreament={this.handledecrease()}
             handlereset={this.handlereset()}
             ></WrapperComp>
         }
