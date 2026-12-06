@@ -36,6 +36,7 @@ function App() {
       {/* <EventManagementSystem/> */}
       {/* <ExpenseTracker/> */}
       {/* <ContactManagementSystem/> */}
+      <h2>app Component</h2>
       <Main />
     </div>
   )
