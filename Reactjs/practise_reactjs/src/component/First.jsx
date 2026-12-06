@@ -5,7 +5,7 @@ class First extends Component{
     constructor(){
         super()
         this.state={
-            message:"this is a msg"
+            message:"this is another msg"
         }
     }
     render(){
