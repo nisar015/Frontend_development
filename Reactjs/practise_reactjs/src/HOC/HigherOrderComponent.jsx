@@ -1,29 +1,28 @@
 import { Component } from "react"
 
-const HigherOrderComponent = (WraperComp) => {
-    return class Newcomp extends Component {
-        constructor() {
+const HigherOrderComponent = (WrapperComp)=>{
+    return class NewComp extends Component{
+        constructor(){
             super()
-            this.state = {
-                count: 0
+            this.state={
+                count:0
             }
         }
-        handleincreament=()=>{
+        handleincrease=()=>{
             this.setState({count:this.state.count+1})
         }
-        handleDecreament=()=>{
+        handledecrease=()=>{
             this.setState({count:this.state.count-1})
         }
         handlereset=()=>{
             this.setState({count:0})
         }
         render(){
-            return <WraperComp {...this.state}
-            handleincreament={this.handleincreament}
-            handleDecreament={this.handleDecreament}
-            handlereset={this.handlereset}
-            >
-            </WraperComp>
+            return <WrapperComp {...this.state}
+            handleincrease={this.handleincrease()}
+            handledecrease={this.handledecrease()}
+            handlereset={this.handlereset()}
+            ></WrapperComp>
         }
     }
 }
