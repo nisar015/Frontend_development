@@ -1,7 +1,7 @@
 import './App.css'
 import MouseHoverHOC from './HOC/MouseHoverHOC'
 import ClickHOC from './HOC/ClickHOC'
-// import First from './component/first'
+import First from './component/first'
 // import One from './Components/'
 // import Main from './components/main'
 // import EventManagementSystem from './EventManagementSystem'
@@ -42,7 +42,7 @@ function App() {
       {/* <ContactManagementSystem/> */}
       <h2>app Component</h2>
       {/* <One/> */}
-      {/* <First/> */}
+      <First/>
       {/* <Main /> */}
       <ClickHOC/>
       <hr />
