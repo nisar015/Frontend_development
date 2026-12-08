@@ -1,9 +1,16 @@
 import { Component } from "react";
+import { ContextConsumer } from "./UserContext";
 
 class Fourth extends Component{
     render(){
         return <div>
-            <h2>{this.props.msg}</h2>
+            <ContextConsumer>
+                {
+                    (value)=>{
+                        return <h1>{value}</h1>
+                    }
+                }
+            </ContextConsumer>
         </div>
     }
 }
