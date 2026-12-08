@@ -7,7 +7,7 @@ class Fourth extends Component{
             <ContextConsumer>
                 {
                     (value)=>{
-                        return <h1>{value}</h1>
+                        return <h1 style={{color:"green"}}>{value}</h1>
                     }
                 }
             </ContextConsumer>
