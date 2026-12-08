@@ -1,16 +1,19 @@
 import { Component } from "react";
 import Second from "./Second";
+import { ContextProvider } from "./UserContext";
 
-class First extends Component{
-    constructor(){
+class First extends Component {
+    constructor() {
         super()
-        this.state={
-            message:"this is another msg"
+        this.state = {
+            message: "this is another msg"
         }
     }
-    render(){
+    render() {
         return <div>
-            <Second msg={this.state.message}/>
+            <ContextProvider value={this.state.message}>
+                <Second />
+            </ContextProvider>
         </div>
     }
 }
