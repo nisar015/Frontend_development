@@ -4,7 +4,7 @@ import Fourth from "./Fourth";
 class Third extends Component{
     render(){
         return <div>
-            <Fourth msg={this.props.msg}/>
+            <Fourth/>
         </div>
     }
 }
