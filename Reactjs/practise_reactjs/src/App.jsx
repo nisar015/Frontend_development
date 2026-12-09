@@ -1,4 +1,5 @@
 import './App.css'
+import MouseHoverRP from './RenderProps/MouseHoverRP'
 import ClickRP from './RenderProps/MouseHoverRP'
 // import MouseHoverHOC from './HOC/MouseHoverHOC'
 // import ClickHOC from './HOC/ClickHOC'
@@ -48,6 +49,7 @@ function App() {
       {/* <ClickHOC/> */}
       <ClickRP/>
       <hr />
+      <MouseHoverRP/>
       {/* <MouseHoverHOC /> */}
     </div>
   )
