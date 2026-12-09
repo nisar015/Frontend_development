@@ -22,9 +22,9 @@ class Counter extends Component{
                 {this.props.render(
                     {
                     count:this.state.count,
-                    increament:this.handleincrease,
-                    decreament:this.handledecrease,
-                    reset:this.handlereset
+                    handleincrease:this.handleincrease,
+                    handledecrease:this.handledecrease,
+                    handlereset:this.handlereset
                     }
                     )
                 }
