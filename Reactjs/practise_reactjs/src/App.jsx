@@ -1,6 +1,6 @@
 import './App.css'
 import MouseHoverRP from './RenderProps/MouseHoverRP'
-import ClickRP from './RenderProps/MouseHoverRP'
+import ClickRP from './RenderProps/ClickRP'
 // import MouseHoverHOC from './HOC/MouseHoverHOC'
 // import ClickHOC from './HOC/ClickHOC'
 // import First from './component/first'
