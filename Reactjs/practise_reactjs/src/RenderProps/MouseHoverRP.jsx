@@ -8,7 +8,6 @@ class MouseHoverRP extends Component {
             <div>
                 <Counter render={({ count, handleincrease, handledecrease, handlereset }) => (
                     <div>
-                        console.log({count});
                         <h2>Hover count</h2>
                         <h3>Count: {count}</h3>
                         <button onMouseOver={handleincrease}>Increament</button>
