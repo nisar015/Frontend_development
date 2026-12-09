@@ -1,5 +1,5 @@
 import { Component } from "react";
-import HOCRP from "./HOCRP";
+import HOCRP from "./HocRP";
 
 class ClickRP extends Component{
     render(){
