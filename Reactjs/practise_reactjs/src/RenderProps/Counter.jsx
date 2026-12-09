@@ -17,7 +17,11 @@ class Counter extends Component{
         this.setState({count:0})
     }
     render(){
-        
+        return (
+            <div>
+                {}
+            </div>
+        )
     }
 }
 export default Counter
