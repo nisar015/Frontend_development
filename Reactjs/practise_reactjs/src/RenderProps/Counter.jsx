@@ -19,7 +19,12 @@ class Counter extends Component{
     render(){
         return (
             <div>
-                {}
+                {this.props.render({
+                    count:this.state.count,
+                    handleincrease:this.handleincrease,
+                    handledecrease:this.handledecrease,
+                    handlereset:this.handlereset
+                })}
             </div>
         )
     }
