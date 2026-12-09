@@ -1,7 +1,7 @@
 import { Component } from "react";
 import HOCRP from "./HOCRP";
 
-class ClickRP extends Component{
+class MouseHoverRP extends Component{
     render(){
         return (
             <HOCRP render={({count,handleincrease,handledecrease,handlereset})=>(
@@ -16,4 +16,4 @@ class ClickRP extends Component{
         )
     }
 }
-export default ClickRP
+export default MouseHoverRP
