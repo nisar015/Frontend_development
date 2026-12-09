@@ -1,5 +1,5 @@
 import { Component } from "react";
-import HOCRP from "./HocRP";
+import HOCRP from "./HOCRP";
 
 class MouseHoverRP extends Component{
     render(){
