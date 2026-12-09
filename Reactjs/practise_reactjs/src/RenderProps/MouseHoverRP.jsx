@@ -10,9 +10,9 @@ class MouseHoverRP extends Component {
                     <div>
                         <h2>Hover count</h2>
                         <h3>Count: {count}</h3>
-                        <button onMouseOver={handleincrease}>Increament</button>
-                        <button onMouseOver={handledecrease}>decreament</button>
-                        <button onMouseOver={handlereset}>reset</button>
+                        <button onMouseEnter={handleincrease}>Increament</button>
+                        <button onMouseEnter={handledecrease}>decreament</button>
+                        <button onMouseEnter={handlereset}>reset</button>
                     </div>
                 )} />
             </div>
