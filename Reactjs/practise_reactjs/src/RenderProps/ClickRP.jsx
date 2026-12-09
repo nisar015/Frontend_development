@@ -1,11 +1,13 @@
 import { Component } from "react";
-import HOCRP from "./HocRP";
+import HOCRP from "./HOCRP";
+import Counter from "./Counter";
 
 class ClickRP extends Component{
     render(){
         return (
             <div>
-                <HOCRP render={({count,handleincrease,handledecrease,handlereset})=>(
+
+                <Counter render={({count,handleincrease,handledecrease,handlereset})=>(
                     <div>
                         <h2>click count</h2>
                         <h3>Count: {count}</h3>
