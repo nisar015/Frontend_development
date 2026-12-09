@@ -6,7 +6,7 @@ class ClickRP extends Component{
     render(){
         return (
             <div>
-
+                <h2>welcome to click counter</h2>
                 <Counter render={({count,handleincrease,handledecrease,handlereset})=>(
                     <div>
                         <h2>click count</h2>
