@@ -1,11 +1,12 @@
 import { Component } from "react";
 import HOCRP from "./HOCRP";
+import Counter from "./Counter";
 
 class MouseHoverRP extends Component{
     render(){
         return (
             <div>
-                <HOCRP render={({count,handleincrease,handledecrease,handlereset})=>(
+                <Counter render={({count,handleincrease,handledecrease,handlereset})=>(
                     <div>
                         <h2>Hover count</h2>
                         <h3>Count: {count}</h3>
