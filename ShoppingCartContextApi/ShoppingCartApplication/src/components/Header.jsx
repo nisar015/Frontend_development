@@ -13,10 +13,9 @@ class Header extends Component {
         }
     }
     render() {
-        return <>
-            <h2>Shopping Cart Application</h2>
-            
-        </>
+        return <div>
+            <userProvider value={this.state.products}></userProvider>
+        </div>
     }
 }
 export default Header 
