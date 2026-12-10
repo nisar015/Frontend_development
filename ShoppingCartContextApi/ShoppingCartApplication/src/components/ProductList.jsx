@@ -9,10 +9,14 @@ class ProductList extends Component {
                         return (
                             <div>
                                 {value.map((val) => {
-                                    <div key={val.id}>
-                                        <h3>{val.id}</h3>
-                                        <p>Price : {val.price}</p>
-                                    </div>
+                                    return (
+                                        <div key={val.id}>
+                                            <h3>ID : {val.id}</h3>
+                                            <h3>Name : {val.name}</h3>
+                                            <p>Price : {val.price}</p>
+                                        </div>
+
+                                    )
                                 })}
                             </div>
                         )
