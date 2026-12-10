@@ -1,5 +1,5 @@
 import { createContext } from "react";
 
-const userContext=createContext()
-export const userProvider=userContext.Provider
-export const userConsumer=userContext.Consumer
+const UserContext=createContext()
+export const UserProvider=UserContext.Provider
+export const UserConsumer=UserContext.Consumer
