@@ -16,6 +16,7 @@ class Header extends Component {
     }
     render() {
         return <>
+            <h2>Shopping Cart Application</h2>
             <userProvider value={this.state.products}>
                 <ProductList/>
             </userProvider>
