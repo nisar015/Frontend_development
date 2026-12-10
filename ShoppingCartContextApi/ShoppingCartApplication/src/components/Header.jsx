@@ -1,4 +1,5 @@
 import { Component } from "react";
+import ProductList from "./ProductList";
 
 class Header extends Component {
     constructor() {
@@ -16,7 +17,7 @@ class Header extends Component {
     render() {
         return <>
             <userProvider value={this.state.products}>
-
+                <ProductList/>
             </userProvider>
         </>
     }
