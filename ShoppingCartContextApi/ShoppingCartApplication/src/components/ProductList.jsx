@@ -1,5 +1,4 @@
 import { Component } from "react";
-import '.ProductList.css'
 import { UserConsumer } from "../context/CartContext";
 class ProductList extends Component {
     render() {
