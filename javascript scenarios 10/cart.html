@@ -118,7 +118,7 @@
                 return response.json()
             }).then(function (data) {
                 console.log(data);
-                allCartItems = data;
+                allCartItems = data; 
                 document.getElementById("cartCount").innerHTML = data.length
                 document.getElementById("totalItems").innerHTML = data.length;
 
