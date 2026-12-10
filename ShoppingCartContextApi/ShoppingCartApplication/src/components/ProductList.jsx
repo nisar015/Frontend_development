@@ -1,15 +1,15 @@
 import { Component } from "react";
-import { userConsumer } from "../context/CartContext";
+import { UserConsumer } from "../context/CartContext";
 class ProductList extends Component{
     render(){
         return <>
-        <userConsumer>
+        <UserConsumer>
             {
                 (value)=>{
                     return <h2>{value}</h2>
                 }
             }
-        </userConsumer>
+        </UserConsumer>
         </>
     }
 }
