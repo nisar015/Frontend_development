@@ -1,4 +1,6 @@
 import { Component } from "react";
+import { userProvider } from "../context/CartContext";
+import ProductList from "./ProductList";
 class Header extends Component {
     constructor() {
         super()
@@ -14,7 +16,9 @@ class Header extends Component {
     }
     render() {
         return <div>
-            <userProvider value={this.state.products}></userProvider>
+            <userProvider value={this.state.products}>
+                <ProductList/>
+            </userProvider>
         </div>
     }
 }
