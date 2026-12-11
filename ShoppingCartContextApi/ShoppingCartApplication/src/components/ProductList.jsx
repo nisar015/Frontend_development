@@ -7,7 +7,7 @@ class ProductList extends Component {
                 {
                     (value) => {
                         return (
-                            <div>
+                            <div style={{width:150,height:150}}>
                                 {value.map((val) => {
                                     return (
                                         <div key={val.id}>
