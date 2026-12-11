@@ -14,6 +14,7 @@ class ProductList extends Component {
                                             <h3>ID : {val.id}</h3>
                                             <h3>Name : {val.name}</h3>
                                             <p>Price : {val.price}</p>
+                                            <button type="button">AddToCart</button>
                                         </div>
 
                                     )
