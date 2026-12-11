@@ -7,10 +7,10 @@ class ProductList extends Component {
                 {
                     (value) => {
                         return (
-                            <div style={{width:200,height:200}}>
+                            <div style={{width:200,height:200,float:"left"}}>
                                 {value.map((val) => {
                                     return (
-                                        <div key={val.id}>
+                                        <div key={val.id} style={{float:"left"}}>
                                             <h3>ID : {val.id}</h3>
                                             <h3>Name : {val.name}</h3>
                                             <p>Price : {val.price}</p>
