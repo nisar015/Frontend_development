@@ -16,8 +16,8 @@ const Hoc =(WrapperComp)=>{
             }
         }
         handleaddtocart=()=>{
-            const newcart={...this.state.cart}
-            newcart.
+            const newcart=[...this.state.cart]
+            newcart.push()
             this.setState()
         }
         render(){
