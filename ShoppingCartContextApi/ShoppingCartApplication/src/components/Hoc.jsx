@@ -1,6 +1,6 @@
 import { Component } from "react";
 
-const Hoc =()=>{
+const Hoc =(WrapperComp)=>{
     return class NewComp extends Component{
         constructor(){
             super()
