@@ -8,7 +8,11 @@ const Hoc =(WrapperComp)=>{
                 cart:[
 
                 ],
-                newcart:{}
+                newcart:{
+                    id:"",
+                    name:"",
+                    price:""
+                }
             }
         }
         handleaddtocart=()=>{
