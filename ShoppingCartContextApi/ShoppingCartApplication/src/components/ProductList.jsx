@@ -1,5 +1,6 @@
 import { Component } from "react";
 import { UserConsumer } from "../context/CartContext";
+import Hoc from "./Hoc";
 class ProductList extends Component {
     render() {
         return <>
@@ -27,4 +28,4 @@ class ProductList extends Component {
         </>
     }
 }
-export default ProductList
+export default Hoc(ProductList)
