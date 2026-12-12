@@ -5,16 +5,18 @@ const Hoc =(WrapperComp)=>{
         constructor(){
             super()
             this.state={
-    
+                cart:[
+                    
+                ]
             }
         }
         handleaddtocart=()=>{
-    
+
         }
         render(){
-            return <div>
-                
-            </div>
+            return <WrapperComp 
+            {...this.state} 
+            handleaddcart={this.handleaddtocart}/>
         }
     }
 
