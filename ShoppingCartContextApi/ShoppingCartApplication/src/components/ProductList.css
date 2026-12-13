@@ -1,13 +1,10 @@
 *{
   background: white;  
 }
+
 #main_card{
     width: 200px;
     height: 200px;
     padding: 5px;
     color: blue;
-}
-.card{
-    float:left
-
 }
