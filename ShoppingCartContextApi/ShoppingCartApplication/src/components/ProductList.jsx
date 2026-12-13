@@ -12,7 +12,7 @@ class ProductList extends Component {
                             <div id="main_card">
                                 {value.map((val) => {
                                     return (
-                                        <div class="card" key={val.id}>
+                                        <div className="card" key={val.id}>
                                             <h3>ID : {val.id}</h3>
                                             <h3>Name : {val.name}</h3>
                                             <p>Price : {val.price}</p>
