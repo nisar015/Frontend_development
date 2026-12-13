@@ -15,7 +15,7 @@ class ProductList extends Component {
                                             <h3>ID : {val.id}</h3>
                                             <h3>Name : {val.name}</h3>
                                             <p>Price : {val.price}</p>
-                                            <button type="button" onClick={this.handleaddtocart(val.id)}>AddToCart</button>
+                                            <button type="button" onClick={this.props.handleaddcart}>AddToCart</button>
                                         </div>
 
                                     )
