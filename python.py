@@ -589,4 +589,4 @@ s2=methods(5,54,5)
 s1.set(24)
 print(s1.avg())
 print(methods.info()) #because info should with all the obj's we use methods.info() here 
-         fdsdsssaaxaxsxssscccccsaaacsa
+         fdsdsssaaxaxsxssscccccsaaacsaa
