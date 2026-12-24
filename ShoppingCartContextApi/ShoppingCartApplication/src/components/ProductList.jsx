@@ -1,5 +1,5 @@
 import { Component } from "react";
-import { UserConsumer } from "../context/CartContext";
+import { UserConsumer, UserProvider } from "../context/CartContext";
 import Hoc from "./Hoc";
 // import './ProductList.css'
 class ProductList extends Component {
@@ -17,9 +17,9 @@ class ProductList extends Component {
     }
     render() {
         return <>
-            <UserConsumer value={this.state.products}>
+            <UserProvider value={this.state.products}>
                 <Header />
-            </UserConsumer>
+            </UserProvider>
         </>
     }
 }
