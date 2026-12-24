@@ -1,5 +1,5 @@
 import { Component } from "react";
-import { UserConsumer, UserProvider } from "../context/CartContext";
+import { UserProvider } from "../context/CartContext";
 import Hoc from "./Hoc";
 // import './ProductList.css'
 class ProductList extends Component {
