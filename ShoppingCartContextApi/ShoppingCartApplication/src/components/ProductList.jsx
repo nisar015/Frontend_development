@@ -23,6 +23,7 @@ class ProductList extends Component {
                         <li>{pro.id}</li>
                         <li>{pro.name}</li>
                         <li>{pro.price}</li>
+                        <li><button>AddToCart</button></li>
                     </ul>
                 })
             }
