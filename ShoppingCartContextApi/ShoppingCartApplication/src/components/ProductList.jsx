@@ -17,26 +17,8 @@ class ProductList extends Component {
     }
     render() {
         return <>
-            <UserConsumer>
-                {
-                    (value) => {
-                        return (
-                            <div id="main_card">
-                                {value.map((val) => {
-                                    return (
-                                        <div className="card" key={val.id}>
-                                            <h3>ID : {val.id}</h3>
-                                            <h3>Name : {val.name}</h3>
-                                            <p>Price : {val.price}</p>
-                                            <button type="button" onClick={this.props.handleaddcart}>AddToCart</button>
-                                        </div>
-
-                                    )
-                                })}
-                            </div>
-                        )
-                    }
-                }
+            <UserConsumer value={this.state.products}>
+                
             </UserConsumer>
         </>
     }
