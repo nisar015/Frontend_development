@@ -18,7 +18,7 @@ class ProductList extends Component {
     render() {
         return <>
             <UserConsumer value={this.state.products}>
-                
+                <Header />
             </UserConsumer>
         </>
     }
