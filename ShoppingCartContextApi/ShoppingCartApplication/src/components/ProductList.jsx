@@ -1,6 +1,7 @@
 import { Component } from "react";
 import { UserProvider } from "../context/CartContext";
 import Hoc from "./Hoc";
+import Header from "./Header";
 // import './ProductList.css'
 class ProductList extends Component {
     constructor() {
@@ -28,7 +29,7 @@ class ProductList extends Component {
                 })
             }
             <UserProvider value={this.state.products}>
-                <Header />
+                <Header/>
             </UserProvider>
         </>
     }
