@@ -17,6 +17,15 @@ class ProductList extends Component {
     }
     render() {
         return <>
+            {
+                this.state.products.map((pro)=>{
+                    return <ul>
+                        <li>{pro.id}</li>
+                        <li>{pro.name}</li>
+                        <li>{pro.price}</li>
+                    </ul>
+                })
+            }
             <UserProvider value={this.state.products}>
                 <Header />
             </UserProvider>
