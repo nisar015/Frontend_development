@@ -32,7 +32,7 @@ class ProductList extends Component {
             </ul>
             <UserProvider value={this.state.products}>
                 <Header />
-            </UserProvider>
+            </UserProvider> 
         </>
     }
 }
