@@ -23,4 +23,4 @@ class ProductList extends Component {
         </>
     }
 }
-export default Hoc(ProductList)
+export default ProductList
