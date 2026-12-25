@@ -12,7 +12,6 @@ function App() {
     <Header/>
     <hr style={{width:100}}/>
     <ProductList/>
-    <hr style={{width:100}}/>
     </>
   )
 }
