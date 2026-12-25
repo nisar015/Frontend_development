@@ -41,7 +41,7 @@ class ProductList extends Component {
                 })
             }
             <UserProvider value={this.state.cartitems}>
-                <Header/>
+                <Cart/>
             </UserProvider>
         </>
     }

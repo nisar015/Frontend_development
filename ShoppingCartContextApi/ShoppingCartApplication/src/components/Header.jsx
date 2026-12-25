@@ -6,6 +6,7 @@ class Header extends Component {
     render() {
         return <div>
             <h1>My Shopping Store.</h1>
+            <Cart/>
         </div>
     }
 }
