@@ -11,18 +11,18 @@ class Cart extends Component {
                             <>
                                 {
                                     value.map((val) => {
-                                        <ul>
-                                            <li style={{ color: "white" }}>{val.id}</li>
-                                            <li>{val.name}</li>
-                                            <li>{val.price}</li>
-                                            <li><button onClick={this.handleRemoveFromCart}>RemoveFromCart</button></li>
-                                        </ul>
-
+                                        return (
+                                            <ul key={val.id}>
+                                                <li style={{ color: "white" }}>{val.id}</li>
+                                                <li>{val.name}</li>
+                                                <li>{val.price}</li>
+                                                <li><button onClick={this.handleRemoveFromCart}>RemoveFromCart</button></li>
+                                            </ul>
+                                        )
                                     })
                                 }
                             </>
                         )
-                        // return   // </ul>
                     }
                 }
             </UserConsumer >
