@@ -11,7 +11,7 @@ class Cart extends Component{
                                         <li>{value.id}</li>
                                         <li>{value.name}</li>
                                         <li>{value.price}</li>
-                                        <li><button onClick={handleRemoveFromCart}>RemoveFromCart</button></li>
+                                        <li><button onClick={this.handleRemoveFromCart}>RemoveFromCart</button></li>
                                     </ul>
                                 }
                             }
