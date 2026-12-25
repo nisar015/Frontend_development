@@ -40,7 +40,6 @@ class ProductList extends Component {
 
                 })
             }
-            <hr style={{color:"white"}}/>
             <UserProvider value={this.state.cartitems}>
                 <Cart/>
             </UserProvider>
