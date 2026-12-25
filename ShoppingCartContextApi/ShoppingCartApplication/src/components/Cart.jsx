@@ -7,9 +7,16 @@ class Cart extends Component {
             <UserConsumer>
                 {
                     (value) => {
-                        return <h1>{value}</h1>
+                        // return <h1>{value}</h1>
+                        return (
+                            <>
+                            {
+                                console.log(value)
+                            }
+                            </>
+                        )
                         // return <ul>
-                        //     <li>{value.id}</li>
+                        //     <li style={{color:"white"}}>{value.id}</li>
                         //     <li>{value.name}</li>
                         //     <li>{value.price}</li>
                         //     <li><button onClick={this.handleRemoveFromCart}>RemoveFromCart</button></li>
