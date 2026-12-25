@@ -27,7 +27,9 @@ class ProductList extends Component {
     };
     handleRemoveFromCart=(i)=>{
         const cartitem=[...this.state.cartitems]
-        cartitem.splice(i,1)
+        cartitem.filter((carti)=>{
+            carti.id != i
+        })
         this.setState({cartitems:cartitem})
     }
     render() {
