@@ -21,13 +21,13 @@ class ProductList extends Component {
         console.log(pro)
         const cartitem=[...this.state.cartitems];
         cartitem.push(pro);
-        this.setState({cartitems:cartitem})
+        this.setState({cartitems:cartitem});
         // console.log(this.state.cartitems)
 
-    }
+    };
     handleRemoveFromCart=(pro)={
         const cartitem=[...this.state.cartitems]
-        cartitem.splice(1)
+        cartitem.splice()
 
     }
     render() {
@@ -45,7 +45,7 @@ class ProductList extends Component {
 
                 })
             }
-            <UserProvider value={this.state.cartitems} val1={this.handleRemoveFromCart}>
+            <UserProvider value={this.state.cartitems,this.handleRemoveFromCart}>
                 <Cart/>
             </UserProvider>
         </>
