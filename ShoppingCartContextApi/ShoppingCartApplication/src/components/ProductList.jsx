@@ -20,7 +20,7 @@ class ProductList extends Component {
             }
         }
     }
-    handleAtoCart=(pro)=>{
+    handleAtoCart=(proid)=>{
         const newpro={...this.state.newproduct}
 
     }
