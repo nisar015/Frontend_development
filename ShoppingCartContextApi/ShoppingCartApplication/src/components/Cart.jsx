@@ -7,7 +7,7 @@ class Cart extends Component {
             <UserConsumer>
                 {
                     (value) => {
-                        console.log("thisi isad")
+                        return <h1>{value}</h1>
                         // return <ul>
                         //     <li>{value.id}</li>
                         //     <li>{value.name}</li>
