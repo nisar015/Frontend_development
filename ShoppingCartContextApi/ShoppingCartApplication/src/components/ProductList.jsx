@@ -18,21 +18,22 @@ class ProductList extends Component {
     }
     render() {
         return <>
-            <ul>
-                {
-                    this.state.products.map((pro) => {
-                        return <ul>
-                            <li>{pro.id}</li>
-                            <li>{pro.name}</li>
-                            <li>{pro.price}</li>
-                            <li><button>AddToCart</button></li>
-                        </ul>
-                    })
-                }
-            </ul>
+
+            {
+                this.state.products.map((pro) => {
+                    return <ul key={pro.id}>
+                        <li>{pro.id}</li>
+                        <li>{pro.name}</li>
+                        <li>{pro.price}</li>
+                        <li><button>AddToCart</button></li>
+
+                    </ul>
+
+                })
+            }
             <UserProvider value={this.state.products}>
                 <Header />
-            </UserProvider> 
+            </UserProvider>
         </>
     }
 }
