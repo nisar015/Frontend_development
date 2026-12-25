@@ -13,15 +13,12 @@ class ProductList extends Component {
                 { id: 4, name: "Keyboard", price: 1500 },
                 { id: 5, name: "Mouse", price: 800 }
             ],
-            newproduct:{
-                "id":null,
-                "name":"",
-                "price":null
-            }
+            cartitems=[]
         }
     }
-    handleAtoCart=(proid)=>{
-        const newpro={...this.state.newproduct}
+    handleAtoCart=(pro)=>{
+        const cartitem=[...this.state.products]
+        cartitem.push(pro)
 
     }
     render() {
