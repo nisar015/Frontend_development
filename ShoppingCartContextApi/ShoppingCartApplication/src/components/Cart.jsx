@@ -8,7 +8,7 @@ class Cart extends Component {
             <UserConsumer>
                 {
                     (value) => {
-                        console.log(value)
+                        // console.log(value)
                         return (
                             <>
                                 {
@@ -18,7 +18,7 @@ class Cart extends Component {
                                                 <li>{val.id}</li>
                                                 <li>{val.name}</li>
                                                 <li>{val.price}</li>
-                                                <li><button onClick={()=>value.handleRemoveFromCart(val.id)}>RemoveFromCart</button></li>
+                                                <li><button onClick={this.handleRemoveFromCart(val.id)}>RemoveFromCart</button></li>
                                             </ul>
                                         )
                                     })
