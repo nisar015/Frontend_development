@@ -12,10 +12,10 @@
 }
 
 ul {
-  display: flex;
-  gap: 20px;
-  width: 200px;
-  list-style: none;
-  height: 200px;
-  flex-direction: column;
+      display: flex;
+    gap: 10px;
+    width: 200px;
+    list-style: none;
+    height: 200px;
+    flex-direction: column;
 }
