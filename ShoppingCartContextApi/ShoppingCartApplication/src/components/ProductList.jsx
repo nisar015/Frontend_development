@@ -47,7 +47,7 @@ class ProductList extends Component {
             }
             <UserProvider value={{
                 cartitems:this.state.cartitems,
-                handleremovefromcart:this.handleRemoveFromCart}}>
+                handleRemoveFromCart:this.handleRemoveFromCart}}>
                 <Cart/>
             </UserProvider>
         </>
