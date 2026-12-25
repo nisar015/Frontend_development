@@ -17,8 +17,9 @@ class ProductList extends Component {
         }
     }
     handleAtoCart=(pro)=>{
-        const cartitem=[...this.state.products]
-        cartitem.push(pro)
+        const cartitem=[...this.state.products];
+        cartitem.push(pro);
+        this.setState({cartitems:cartitem})
 
     }
     render() {
