@@ -20,7 +20,7 @@ class ProductList extends Component {
 
             {
                 this.state.products.map((pro) => {
-                    return <ul key={pro.id} className="ul">
+                    return <ul key={pro.id}>
                         <li>{pro.id}</li>
                         <li>{pro.name}</li>
                         <li>{pro.price}</li>
