@@ -25,11 +25,6 @@ class ProductList extends Component {
         // console.log(this.state.cartitems)
 
     };
-    handleRemoveFromCart=(pro)={
-        const cartitem=[...this.state.cartitems]
-        cartitem.splice()
-
-    }
     render() {
         return <>
 
