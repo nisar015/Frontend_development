@@ -25,6 +25,11 @@ class ProductList extends Component {
         // console.log(this.state.cartitems)
 
     }
+    handleRemoveFromCart=(pro)={
+        const cartitem=[...this.state.cartitems]
+        cartitem.splice(1)
+
+    }
     render() {
         return <>
 
@@ -40,7 +45,7 @@ class ProductList extends Component {
 
                 })
             }
-            <UserProvider value={this.state.cartitems}>
+            <UserProvider value={this.state.cartitems} val1={this.handleRemoveFromCart}>
                 <Cart/>
             </UserProvider>
         </>
