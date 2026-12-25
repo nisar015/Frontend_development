@@ -2,9 +2,7 @@ import { Component } from "react";
 import { UserConsumer } from "../context/CartContext";
 
 class Cart extends Component {
-    handleRemoveFromCart=()={
-
-    }
+    
     render() {
         return <div>
             <UserConsumer>
@@ -13,13 +11,13 @@ class Cart extends Component {
                         return (
                             <>
                                 {
-                                    value.map((val) => {
+                                    value.map((val,i) => {
                                         return (
                                             <ul key={val.id}>
                                                 <li>{val.id}</li>
                                                 <li>{val.name}</li>
                                                 <li>{val.price}</li>
-                                                <li><button onClick={this.handleRemoveFromCart(val)}>RemoveFromCart</button></li>
+                                                <li><button onClick={this.handleRemoveFromCart(i)}>RemoveFromCart</button></li>
                                             </ul>
                                         )
                                     })
