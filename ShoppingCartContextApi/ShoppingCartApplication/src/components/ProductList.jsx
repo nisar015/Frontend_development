@@ -13,7 +13,7 @@ class ProductList extends Component {
                 { id: 4, name: "Keyboard", price: 1500 },
                 { id: 5, name: "Mouse", price: 800 }
             ],
-            cartitems=[]
+            cartitems:[]
         }
     }
     handleAtoCart=(pro)=>{
