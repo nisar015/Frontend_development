@@ -1,14 +1,20 @@
-*{
-  background: black;  
+* {
+  background: black;
 }
 
-#main_card{
-    width: 200px;
-    height: 300px;
-    padding: 5px;
-    color: blue;
-    /* float: left; */
+#main_card {
+  width: 200px;
+  height: 300px;
+  padding: 5px;
+  color: blue;
+  /* float: left; */
 }
-ul{
+
+ul {
+  display: flex;
+  gap: 20px;
+  width: 200px;
   list-style: none;
+  height: 200px;
+  flex-direction: column;
 }
