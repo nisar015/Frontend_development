@@ -5,6 +5,7 @@ class Cart extends Component{
     render(){
         return <div>
             <UserConsumer>
+                console.log(value)
                             {
                                 (value)=>{
                                     return <ul>

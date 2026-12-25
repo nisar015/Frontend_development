@@ -2,6 +2,7 @@ import { Component } from "react";
 import { UserProvider } from "../context/CartContext";
 import './ProductList.css'
 import Header from "./Header";
+import Cart from "./Cart";
 class ProductList extends Component {
     constructor() {
         super()
