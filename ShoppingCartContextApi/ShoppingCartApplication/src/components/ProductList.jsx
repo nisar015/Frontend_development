@@ -21,6 +21,7 @@ class ProductList extends Component {
         const cartitem=[...this.state.products];
         cartitem.push(pro);
         this.setState({cartitems:cartitem})
+        console.log(this.state.cartitems)
 
     }
     render() {
