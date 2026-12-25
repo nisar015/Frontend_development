@@ -10,7 +10,9 @@ function App() {
   return (
     <>
     <Header/>
+    <hr style={{width:100}}/>
     <ProductList/>
+    <hr style={{width:100}}/>
     </>
   )
 }
