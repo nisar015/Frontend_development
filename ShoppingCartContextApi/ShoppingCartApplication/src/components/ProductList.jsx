@@ -12,7 +12,12 @@ class ProductList extends Component {
                 { id: 3, name: "Headphones", price: 2000 },
                 { id: 4, name: "Keyboard", price: 1500 },
                 { id: 5, name: "Mouse", price: 800 }
-            ]
+            ],
+            newproduct:{
+                "id":null,
+                "name":"",
+                "price":null
+            }
         }
     }
     render() {
