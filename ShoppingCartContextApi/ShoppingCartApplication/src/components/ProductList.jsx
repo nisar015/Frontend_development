@@ -20,6 +20,10 @@ class ProductList extends Component {
             }
         }
     }
+    handleAtoCart=()=>{
+        const newpro={...this.state.newproduct}
+
+    }
     render() {
         return <>
 
@@ -29,7 +33,7 @@ class ProductList extends Component {
                         <li>{pro.id}</li>
                         <li>{pro.name}</li>
                         <li>{pro.price}</li>
-                        <li><button>AddToCart</button></li>
+                        <li><button onClick={()=>{this.handleAtoCart(pro.id)}}>AddToCart</button></li>
 
                     </ul>
 
