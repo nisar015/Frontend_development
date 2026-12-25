@@ -32,7 +32,7 @@ class ProductList extends Component {
                         <li>{pro.id}</li>
                         <li>{pro.name}</li>
                         <li>{pro.price}</li>
-                        <li><button onClick={()=>{this.handleAtoCart(pro.id)}}>AddToCart</button></li>
+                        <li><button onClick={()=>{this.handleAtoCart(pro)}}>AddToCart</button></li>
 
                     </ul>
 
