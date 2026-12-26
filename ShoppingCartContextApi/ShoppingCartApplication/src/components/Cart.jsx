@@ -11,6 +11,7 @@ class Cart extends Component {
                         // console.log(value)   
                         return (
                             <>
+                            <h2>{value.length}</h2>
                                 {
                                     value.cartitems.map((val) => {
                                         return (
