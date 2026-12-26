@@ -47,7 +47,6 @@ class ProductList extends Component {
                 cartitems: this.state.cartitems,
                 handleRemoveFromCart: this.handleRemoveFromCart
             }}>
-                <Header />
                 <Cart/>
             </UserProvider>
         </>
