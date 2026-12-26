@@ -9,6 +9,7 @@ class Header extends Component {
             <UserConsumer>
                 {
                     (value)=>{
+                        console.log(value)
                         return <>
                         {
                             <h2>{value.cartitems.length}</h2>
