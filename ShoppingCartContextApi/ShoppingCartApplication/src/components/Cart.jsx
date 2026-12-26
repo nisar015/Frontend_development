@@ -1,5 +1,6 @@
 import { Component } from "react";
 import { UserConsumer } from "../context/CartContext";
+import Footer from "./Footer";
 
 class Cart extends Component {
     
@@ -28,6 +29,7 @@ class Cart extends Component {
                     }
                 }
             </UserConsumer >
+            <Footer/>
         </div>
     }
 }
