@@ -8,7 +8,7 @@ class Cart extends Component {
             <UserConsumer>
                 {
                     (value) => {
-                        console.log(value)
+                        console.log(value)   
                         return (
                             <>
                                 {
