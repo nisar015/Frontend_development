@@ -9,7 +9,15 @@ class Header extends Component {
             <UserConsumer>
                 {
                     (value)=>{
-                        return <h2>{value}</h2>
+                        return <>
+                        {
+                            value.map((val)=>{
+                                return <ul>
+                                    <li>{val.cartitems}</li>
+                                </ul>
+                            })
+                        }
+                        </>
                     }
                 }
             </UserConsumer>
