@@ -12,13 +12,13 @@ class Cart extends Component {
                         return (
                             <>
                                 {
-                                    value.map((val) => {
+                                    value.cartitems.map((val) => {
                                         return (
                                             <ul key={val.id}>
                                                 <li>{val.id}</li>
                                                 <li>{val.name}</li>
                                                 <li>{val.price}</li>
-                                                <li><button onClick={handleRemoveFromCart}>RemoveFromCart</button></li>
+                                                <li><button onClick={this.handleRemoveFromCart(val.id)}>RemoveFromCart</button></li>
                                             </ul>
                                         )
                                     })
