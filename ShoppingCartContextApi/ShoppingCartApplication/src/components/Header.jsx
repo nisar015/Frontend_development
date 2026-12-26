@@ -9,7 +9,7 @@ class Header extends Component {
             <UserConsumer>
                 {
                     (value)=>{
-                        return <h2>{value.cartitems.length}</h2>
+                        return <h2>{value}</h2>
                     }
                 }
             </UserConsumer>
