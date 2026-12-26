@@ -3,6 +3,7 @@ import { UserProvider } from "../context/CartContext";
 import './ProductList.css'
 import Header from "./Header";
 import Cart from "./Cart";
+import Footer from "./Footer";
 class ProductList extends Component {
     constructor() {
         super()
@@ -48,6 +49,7 @@ class ProductList extends Component {
                 handleRemoveFromCart: this.handleRemoveFromCart
             }}>
                 <Cart/>
+                <Footer/>
             </UserProvider>
         </>
     }
