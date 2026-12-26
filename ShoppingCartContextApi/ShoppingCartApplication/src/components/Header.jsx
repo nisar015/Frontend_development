@@ -8,7 +8,7 @@ class Header extends Component {
         return <div>
             <h1>My Shopping Store.</h1>
             <Cart/>
-            <UserConsumer>
+            {/* <UserConsumer>
                 {
                     (value)=>{
                         console.log(value)
@@ -19,7 +19,7 @@ class Header extends Component {
                         </>
                     }
                 }
-            </UserConsumer>
+            </UserConsumer> */}
         </div>
     }
 }
