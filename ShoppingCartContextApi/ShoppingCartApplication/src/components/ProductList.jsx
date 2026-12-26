@@ -14,19 +14,19 @@ class ProductList extends Component {
                 { id: 4, name: "Keyboard", price: 1500 },
                 { id: 5, name: "Mouse", price: 800 }
             ],
-            cartitems:[]
+            cartitems: []
         }
     }
-    handleAtoCart=(pro)=>{
+    handleAtoCart = (pro) => {
         console.log(pro)
-        const cartitem=[...this.state.cartitems];
+        const cartitem = [...this.state.cartitems];
         cartitem.push(pro);
-        this.setState({cartitems:cartitem});
+        this.setState({ cartitems: cartitem });
         // console.log(this.state.cartitems)
 
     };
-    handleRemoveFromCart=(i)=>{
-        
+    handleRemoveFromCart = (i) => {
+
     }
     render() {
         return <>
@@ -37,17 +37,18 @@ class ProductList extends Component {
                         <li>{pro.id}</li>
                         <li>{pro.name}</li>
                         <li>{pro.price}</li>
-                        <li><button onClick={()=>{this.handleAtoCart(pro)}}>AddToCart</button></li>
+                        <li><button onClick={() => { this.handleAtoCart(pro) }}>AddToCart</button></li>
 
                     </ul>
 
                 })
             }
             <UserProvider value={{
-                cartitems:this.state.cartitems,
-                handleRemoveFromCart:this.handleRemoveFromCart}}>
-                    <Header/>
-                <Cart/>
+                cartitems: this.state.cartitems,
+                handleRemoveFromCart: this.handleRemoveFromCart
+            }}>
+                <Header />
+                <Cart />
             </UserProvider>
         </>
     }
