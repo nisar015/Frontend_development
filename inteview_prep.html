@@ -40,13 +40,17 @@ function hoist(){
 hoist()
 > variables cannot be declared with let 
 > if we use let that variables cannot be accessed before intializaion.
+
 > Life Cycle hooks 
 > means set of hidden methods/hidden functions
 > life cycle hooks will run in background even if we dont use
+
+--First hook triggered when component mounted
 > constructor is the first life cycle hook
 > it will be called whenever new component is created
 > calling api or server is restricted
 > overwrites this.state
---this is the second hook triggered when component mounted
+
+--Second hook triggered when component mounted--
 > Static getDerivedStateFromProps - means we use this if current component state depended on prop coming from parent component of this current prop
 > 
