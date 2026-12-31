@@ -19,11 +19,12 @@ class ProductList extends Component {
             cartlength:null
         }
     }
-    handleAtoCart = (pro,cartlength) => {
+    handleAtoCart = (pro) => {
         console.log(pro)
         const cartitem = [...this.state.cartitems];
         cartitem.push(pro);
-        this.setState({ cartitems: cartitem ,cartlength:cartitem.length});
+        console.log(cartitem.length)
+        this.setState({ cartitems: cartitem });
         // console.log(this.state.cartitems)
 
     };
