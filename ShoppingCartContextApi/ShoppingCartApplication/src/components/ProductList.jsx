@@ -31,7 +31,7 @@ class ProductList extends Component {
         const newc=this.state.cartitems.filter((ci)=>{
             return ci.id !== id
         })
-        console.log(newc)
+        this.setState({cartitems:newc})
     }
     render() {
         return <>
