@@ -15,7 +15,9 @@ class Footer extends Component{
                                     return a+b.price
                                 },0)
                             }
+                    
                             </>
+                            
                             
                         )
                     }
