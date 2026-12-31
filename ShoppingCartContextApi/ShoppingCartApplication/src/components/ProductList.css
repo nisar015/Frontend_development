@@ -11,7 +11,8 @@
 }
 
 ul {
-  border-bottom: 2px;
+  border-radius: 2px;
+  border-color:cadetblue;
   display: flex;
   gap: 10px;
   justify-content: space-evenly;
