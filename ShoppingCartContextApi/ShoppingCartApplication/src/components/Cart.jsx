@@ -14,9 +14,9 @@ class Cart extends Component {
                         return (
                             <>
                                 {
-                                    value.cartitems.map((val) => {
+                                    value.cartitems.map((val,id) => {
                                         return (
-                                            <ul key={val.id}>
+                                            <ul key={id}>
                                                 <li>{val.id}</li>
                                                 <li>{val.name}</li>
                                                 <li>{val.price}</li>
