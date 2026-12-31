@@ -51,6 +51,7 @@ class ProductList extends Component {
             }
             <UserProvider value={{
                 cartitems: this.state.cartitems,
+                cartlength:this.state.cartitems.length,
                 handleRemoveFromCart: this.handleRemoveFromCart
             }}>
                 <hr style={{width:100}} />
