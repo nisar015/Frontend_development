@@ -26,8 +26,11 @@ class ProductList extends Component {
         // console.log(this.state.cartitems)
 
     };
-    handleRemoveFromCart = () => {
-        
+    handleRemoveFromCart = (id) => {
+        const newc=this.state.cartitems.filter((ci)=>{
+            return ci.id !== id
+        })
+        console.log(newc)
     }
     render() {
         return <>
