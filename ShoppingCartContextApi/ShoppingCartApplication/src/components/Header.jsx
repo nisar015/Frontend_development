@@ -12,7 +12,7 @@ class Header extends Component {
                         return (
                             <>
                             {
-                                <h2>{value.cartlength}</h2>
+                                console.log({value})
                             }
                             </>
                         )
