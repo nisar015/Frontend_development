@@ -15,7 +15,7 @@ class Cart extends Component {
                         return (
                             <>
                                 {
-                                    value.cartlength == null
+                                    value.cartlength === null
                                         ? <h2>Cart is empty</h2>
                                         :
 
