@@ -12,7 +12,9 @@ class Footer extends Component{
                             <>
                             {
                                 value.cartitems.map((cartval)=>{
-                                    <li>{cartval.Price}</li>
+                                    return (
+                                        cartval
+                                    )
                                 })
                             }
                             </>
