@@ -1,14 +1,16 @@
 import { Component } from "react";
+import { UserConsumer } from "../context/CartContext";
 
 class Footer extends Component{
     render(){
         return <div>
-            <h2>Footer</h2>
-            {
-                (value)=>{
-                    console.log(value)
+            <UserConsumer>
+                {
+                    (value)=>{
+                        return <h2>{value}</h2>
+                    }
                 }
-            }
+            </UserConsumer>
         </div>
     }
 }
