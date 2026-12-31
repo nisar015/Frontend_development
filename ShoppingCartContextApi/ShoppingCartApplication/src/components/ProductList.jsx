@@ -50,7 +50,7 @@ class ProductList extends Component {
             }}>
                 <hr style={{width:100}} />
                 <Cart/>
-                {this.state.cartitems.length==0 ? <hr style={{width:100}} /> : <hr style={{width:0}} />}
+                {this.state.cartitems.length !== 0 ? <hr style={{width:100}} /> : <hr style={{width:0}} />}
                 <Footer/>
             </UserProvider>
         </>
