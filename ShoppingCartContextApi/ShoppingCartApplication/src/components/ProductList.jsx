@@ -53,6 +53,7 @@ class ProductList extends Component {
                 cartlength:this.state.cartitems.length,
                 handleRemoveFromCart: this.handleRemoveFromCart
             }}>
+                <Header/>
                 <hr style={{width:100}} />
                 <Cart/>
                 {this.state.cartitems.length !== 0 ? <hr style={{width:100}} /> : <hr style={{width:0}} />}
