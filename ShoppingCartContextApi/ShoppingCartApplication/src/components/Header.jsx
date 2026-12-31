@@ -12,9 +12,7 @@ class Header extends Component {
                         return (
                             <>
                             {
-                                value.map((v)=>{
-                                    return v.cartlength
-                                })
+                                console.log(value)
                             }
                             </>
                         )
