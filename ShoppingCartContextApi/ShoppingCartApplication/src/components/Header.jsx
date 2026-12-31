@@ -13,7 +13,7 @@ class Header extends Component {
                         return (
                             <>
                             {
-                                value
+                                console.log(value)
                             }
                             </>
                         )
