@@ -14,6 +14,9 @@ class Cart extends Component {
                         return (
                             <>
                                 {
+                                    value.cartitems.length == null 
+                                    ? <h2>Cart is empty</h2>
+                                    :
                                     value.cartitems.map((val) => {
                                         return (
                                             <ul key={val.id}>
