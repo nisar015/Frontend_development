@@ -5,6 +5,7 @@ class Footer extends Component{
     render(){
         return <div>
             <h2>Footer</h2>
+            <h3>Total Cart Value</h3>
             <UserConsumer>
                 {
                     (value)=>{
