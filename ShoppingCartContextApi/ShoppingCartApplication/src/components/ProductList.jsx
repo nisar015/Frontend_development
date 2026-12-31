@@ -26,8 +26,8 @@ class ProductList extends Component {
         // console.log(this.state.cartitems)
 
     };
-    handleRemoveFromCart = (i) => {
-
+    handleRemoveFromCart = () => {
+        
     }
     render() {
         return <>
