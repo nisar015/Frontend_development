@@ -35,6 +35,6 @@ class Cart extends Component {
                 }
             </UserConsumer >
         </div>
-    }
+    } 
 }
 export default Cart 
