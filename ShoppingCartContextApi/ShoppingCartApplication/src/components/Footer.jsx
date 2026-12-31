@@ -12,7 +12,7 @@ class Footer extends Component{
                             <>
                             {
                                 value.cartitems.reduce((a,b)=>{
-                                    return `Total cart value is ${a+b.price}`
+                                    return a+b.price
                                 },0)
                             }
                             </>
