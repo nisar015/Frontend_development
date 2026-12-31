@@ -37,4 +37,4 @@ class Cart extends Component {
         </div>
     }
 }
-export default Cart
+export default Cart 
