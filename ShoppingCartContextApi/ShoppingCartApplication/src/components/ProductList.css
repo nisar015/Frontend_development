@@ -1,3 +1,7 @@
+*{
+  background: whitesmoke;
+  color: black
+}
 #main_card {
   width: 200px;
   height: 300px;
