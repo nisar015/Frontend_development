@@ -15,20 +15,17 @@ class Cart extends Component {
                         return (
                             <>
                                 {
-                                    value.cartlength === null
-                                        ? <h2>Cart is empty</h2>
-                                        :
 
-                                        value.cartitems.map((val) => {
-                                            return (
-                                                <ul key={val.id}>
-                                                    <li>{val.id}</li>
-                                                    <li>{val.name}</li>
-                                                    <li>{val.price}</li>
-                                                    <li><button onClick={() => value.handleRemoveFromCart(val.id)}>RemoveFromCart</button></li>
-                                                </ul>
-                                            )
-                                        })
+                                    value.cartitems.map((val) => {
+                                        return (
+                                            <ul key={val.id}>
+                                                <li>{val.id}</li>
+                                                <li>{val.name}</li>
+                                                <li>{val.price}</li>
+                                                <li><button onClick={() => value.handleRemoveFromCart(val.id)}>RemoveFromCart</button></li>
+                                            </ul>
+                                        )
+                                    })
 
                                 }
 
