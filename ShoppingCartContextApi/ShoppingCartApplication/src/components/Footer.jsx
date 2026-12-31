@@ -7,7 +7,15 @@ class Footer extends Component{
             <UserConsumer>
                 {
                     (value)=>{
-                        return <h2>{value}</h2>
+                        return (
+                            <>
+                            {
+                                value.cartitems.map((cartval)=>{
+
+                                })
+                            }
+                            </>
+                        )
                     }
                 }
             </UserConsumer>
