@@ -13,7 +13,9 @@ class Footer extends Component{
                             {
                                 value.cartitems.map((cartval)=>{
                                     return (
-                                        cartval.price
+                                        cartval.reduce((a,b)=>{
+                                            return a+b.price
+                                        },0)
                                     )
                                 })
                             }
