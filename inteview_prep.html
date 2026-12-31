@@ -93,3 +93,14 @@ hoist()
 
 
 > if we want to change state then we can only change it in Static getDerivedStateFromProps lifecycle hook based on props 
+> ex
+constructor(){
+  super()
+  this.state={
+    salary:3
+  }
+}
+Static getDerivedStateFromProps(prop,state){
+  console.log(prop)
+  console.log(state)
+}
