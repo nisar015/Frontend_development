@@ -31,7 +31,7 @@ class Cart extends Component {
 
                             </>
                         )
-                    }
+                    } 
                 }
             </UserConsumer >
         </div>
