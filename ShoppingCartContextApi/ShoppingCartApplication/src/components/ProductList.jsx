@@ -48,6 +48,7 @@ class ProductList extends Component {
                 cartitems: this.state.cartitems,
                 handleRemoveFromCart: this.handleRemoveFromCart
             }}>
+                <hr style={{width:100}} />
                 <Cart/>
                 <Footer/>
             </UserProvider>
