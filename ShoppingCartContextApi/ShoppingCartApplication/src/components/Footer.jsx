@@ -16,6 +16,7 @@ class Footer extends Component{
                                 },0)
                             }
                             </>
+                            
                         )
                     }
                 }

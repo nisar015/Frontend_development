@@ -6,6 +6,7 @@ class Cart extends Component {
     
     render() {
         return <div>
+            <h1>Cart</h1>
             <UserConsumer>
                 {
                     (value) => {
@@ -23,7 +24,9 @@ class Cart extends Component {
                                             </ul>
                                         )
                                     })
+
                                 }
+                            
                             </>
                         )
                     }
