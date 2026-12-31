@@ -80,7 +80,11 @@ hoist()
 > getsnapshotbeforeupdate
 
 --Fifth hook triggered when component Updated--
+> we should call api in this hook only
 > ComponentDidUpdate
 
 > UnMounting Phase
 > componentWillUnMount - this executes when component is removed
+
+
+> if we want to change state then we can only change it in Static getDerivedStateFromProps lifecycle hook based on props 
