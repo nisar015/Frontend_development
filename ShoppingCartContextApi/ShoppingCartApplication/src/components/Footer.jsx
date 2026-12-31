@@ -4,6 +4,7 @@ import { UserConsumer } from "../context/CartContext";
 class Footer extends Component{
     render(){
         return <div>
+            <h2>Footer</h2>
             <UserConsumer>
                 {
                     (value)=>{
