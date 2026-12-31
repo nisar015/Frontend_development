@@ -8,6 +8,7 @@ class Footer extends Component{
             <p>Total Cart Value</p>
             <UserConsumer>
                 {
+                    
                     (value)=>{
                         return (
                             <>
