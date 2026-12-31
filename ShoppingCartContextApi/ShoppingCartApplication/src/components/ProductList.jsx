@@ -50,6 +50,7 @@ class ProductList extends Component {
             }}>
                 <hr style={{width:100}} />
                 <Cart/>
+                <hr style={{width:100}} />
                 <Footer/>
             </UserProvider>
         </>
