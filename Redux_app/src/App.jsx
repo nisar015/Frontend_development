@@ -9,7 +9,7 @@ function App() {
 
   return (
     <>
-    <p>this is redux</p>
+    <h2>this is redux</h2>
     </>
   )
 }
